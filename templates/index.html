@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pi Todo Board</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+<header>
+  <h1>📋 Pi Todo Board</h1>
+  <button id="add-btn">+ New Ticket</button>
+</header>
+
+<main class="board">
+  <section class="column" data-column="todo">
+    <h2>Todo</h2>
+    <div class="card-list"></div>
+  </section>
+
+  <section class="column" data-column="doing">
+    <h2>In Progress</h2>
+    <div class="card-list"></div>
+  </section>
+
+  <section class="column" data-column="done">
+    <h2>Done</h2>
+    <div class="card-list"></div>
+  </section>
+</main>
+
+<!-- Edit / Create Modal -->
+<div id="modal-overlay" class="overlay hidden">
+  <div class="modal">
+    <h3 id="modal-title">New Ticket</h3>
+    <label>Title
+      <input type="text" id="edit-title" placeholder="Ticket title" />
+    </label>
+    <label>Description
+      <textarea id="edit-desc" rows="4" placeholder="Description"></textarea>
+    </label>
+    <div class="modal-actions">
+      <button id="save-btn">Save</button>
+      <button id="cancel-btn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

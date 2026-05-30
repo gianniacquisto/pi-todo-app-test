@@ -1,0 +1,16 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "title": "Example Ticket 3",
+      "description": "This is a sample ticket to get you started.",
+      "column": "todo"
+    },
+    {
+      "id": 2,
+      "title": "test",
+      "description": "feed the dog",
+      "column": "todo"
+    }
+  ]
+}
